@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#ff0000"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f6fa"
+textColor = "#1e1e1e"
+font = "sans serif"
+
+[server]
+# "none" verhindert, dass Streamlit beim Start alle transformers-Submodule
+# enumeriert und dabei tausende harmlose Deprecation-Warnings ausgibt.
+# Nachteil: kein Auto-Reload bei Code-Aenderungen - Browser-Reload reicht.
+fileWatcherType = "none"
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[logger]
+level = "error"

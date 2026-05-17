@@ -1,0 +1,291 @@
+[
+  {
+    "id": "q01",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "Wer ist der Modulverantwortliche für Datenbanksysteme 1?",
+    "expected_answer": "Prof. Dr. Hartwig Grabowski ist der Modulverantwortliche für Datenbanksysteme 1 (AI-13).",
+    "expected_sources": ["AI-13_Datenbanksysteme1.txt"]
+  },
+  {
+    "id": "q02",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "Wie viele ECTS gibt es für Programmierung 1?",
+    "expected_answer": "Programmierung 1 (AI-04) bringt 5 ECTS.",
+    "expected_sources": ["AI-04_Programmierung1.txt"]
+  },
+  {
+    "id": "q03",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "In welchem Semester wird Software Engineering 1 angeboten?",
+    "expected_answer": "Software Engineering 1 (AI-14) wird im 3. Semester angeboten.",
+    "expected_sources": ["AI-14_Software_Engineering1.txt"]
+  },
+  {
+    "id": "q04",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "Wie viele ECTS hat das Modul Grafische Benutzerschnittstellen (AI-01)?",
+    "expected_answer": "AI-01 Grafische Benutzerschnittstellen umfasst 7 ECTS (mit 6 SWS).",
+    "expected_sources": ["AI-01_Grafische_Benutzerschnittstellen.txt"]
+  },
+  {
+    "id": "q05",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "Welche Vorkenntnisse setzt Datenbanksysteme 1 voraus?",
+    "expected_answer": "Voraussetzung ist das Modul 'Objektorientierte Programmierung'.",
+    "expected_sources": ["AI-13_Datenbanksysteme1.txt"]
+  },
+  {
+    "id": "q06",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "In welchem Semester findet Computernetze (AI-12) statt?",
+    "expected_answer": "Computernetze AI-12 wird im 3. Semester angeboten.",
+    "expected_sources": ["AI-12_Computernetze.txt"]
+  },
+  {
+    "id": "q07",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "Wie viele ECTS hat die Bachelorarbeit?",
+    "expected_answer": "Die Bachelorarbeit umfasst 14 ECTS und liegt im 7. Semester.",
+    "expected_sources": ["Bachelorarbeit.txt"]
+  },
+  {
+    "id": "q08",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "Wie viele ECTS hat das Modul Betriebliche Praxis (AI-23)?",
+    "expected_answer": "Betriebliche Praxis (AI-23) hat 30 ECTS und ist im 6. Semester.",
+    "expected_sources": ["AI-23_Betriebliche_Praxis.txt"]
+  },
+  {
+    "id": "q09",
+    "category": "Mehrschritt",
+    "difficulty": "medium",
+    "facet": "modul",
+    "question": "Welche Module mit Mathematik-Bezug gibt es im Studiengang und wie viele ECTS sind das insgesamt?",
+    "expected_answer": "Mathematik 1 (AI-05), Mathematik 2 (AI-10), Mathematik 3 (AI-16) und Mathematik 4 (AI-22). Jedes Modul hat 5 ECTS, zusammen 20 ECTS.",
+    "expected_sources": [
+      "AI-05_Mathematik1.txt",
+      "AI-10_Mathematik2.txt",
+      "AI-16_Mathematik3.txt",
+      "AI-22_Mathematik4.txt"
+    ]
+  },
+  {
+    "id": "q10",
+    "category": "Mehrschritt",
+    "difficulty": "medium",
+    "facet": "modul",
+    "question": "Welche Module gibt es im 3. Semester und wie viele ECTS bringt das Semester insgesamt?",
+    "expected_answer": "AI-12 Computernetze, AI-13 Datenbanksysteme 1, AI-14 Software Engineering 1, AI-16 Mathematik 3, AI-17 Internet-Programmierung sowie Systemprogrammierung. Pro Modul 5 ECTS, zusammen 30 ECTS.",
+    "expected_sources": ["Modulindex.txt"]
+  },
+  {
+    "id": "q11",
+    "category": "Mehrschritt",
+    "difficulty": "medium",
+    "facet": "modul",
+    "question": "Welche Vertiefungen gibt es im 7. Semester?",
+    "expected_answer": "Vertiefung Anwendungsentwicklung, Vertiefung Embedded Systems, Vertiefung Kommunikation und Verteilte Systeme sowie Vertiefung Künstliche Intelligenz – jeweils 6 ECTS.",
+    "expected_sources": [
+      "Vertiefung_Anwendungsentwicklung.txt",
+      "Vertiefung_Embedded_Systems.txt",
+      "Vertiefung_Kommunikation_und_Verteilte_Systeme.txt",
+      "Vertiefung_Kuenstliche_Intelligenz.txt"
+    ]
+  },
+  {
+    "id": "q12",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "allgemein",
+    "question": "Ab welcher Note gilt eine Modulprüfung als bestanden?",
+    "expected_answer": "Die Prüfung ist bestanden, wenn die Modulnote mindestens 'ausreichend' (4,0) ist und alle unbenoteten Prüfungsleistungen 'mit Erfolg' (m.E.) attestiert sind.",
+    "expected_sources": ["Pruefungsregeln.txt"]
+  },
+  {
+    "id": "q13",
+    "category": "Faktenfrage",
+    "difficulty": "medium",
+    "facet": "allgemein",
+    "question": "Was ist eine mündliche Ergänzungsprüfung und wann findet sie statt?",
+    "expected_answer": "Eine mündliche Ergänzungsprüfung wird angeboten, wenn die Wiederholungsprüfung (nicht der Erstversuch) mit der Note 4,3 bewertet wurde. Bestenfalls kann darin die Note 4,0 erreicht werden.",
+    "expected_sources": ["Pruefungsregeln.txt"]
+  },
+  {
+    "id": "q14",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "allgemein",
+    "question": "Bis wann muss man sich spätestens zu einer Prüfungsleistung anmelden?",
+    "expected_answer": "Spätestens eine Woche vor Beginn der Prüfungsperiode; eine nachträgliche Anmeldung ist nicht möglich.",
+    "expected_sources": ["Pruefungsregeln.txt"]
+  },
+  {
+    "id": "q15",
+    "category": "Faktenfrage",
+    "difficulty": "medium",
+    "facet": "allgemein",
+    "question": "Was passiert, wenn nach dem 4. Semester nicht alle 60 Credits aus den ersten beiden Semestern erbracht sind?",
+    "expected_answer": "Es droht ein Ausschluss wegen Fristüberschreitung (§ 6 Abs. 3 SPO), der zur Exmatrikulation von Amts wegen führen kann.",
+    "expected_sources": ["Pruefungsregeln.txt"]
+  },
+  {
+    "id": "q16",
+    "category": "Faktenfrage",
+    "difficulty": "medium",
+    "facet": "allgemein",
+    "question": "Wie wird ein Drittversuch beantragt?",
+    "expected_answer": "Nach zweimaligem Nichtbestehen muss ein Beratungsgespräch beim Fachdozenten stattfinden, der eine Bescheinigung ausstellt. Mit dieser kann der Studierende beim Prüfungsamt den Drittversuch anmelden.",
+    "expected_sources": ["Pruefungsregeln.txt"]
+  },
+  {
+    "id": "q17",
+    "category": "Übersicht",
+    "difficulty": "easy",
+    "facet": "metadaten",
+    "question": "Wie viele ECTS hat der gesamte Bachelor Angewandte Informatik?",
+    "expected_answer": "Insgesamt 210 ECTS verteilt auf 35 Module.",
+    "expected_sources": ["Modulindex.txt"]
+  },
+  {
+    "id": "q18",
+    "category": "Übersicht",
+    "difficulty": "easy",
+    "facet": "metadaten",
+    "question": "Wie viele Module hat der Studiengang insgesamt und wie viele davon haben einen Modulcode?",
+    "expected_answer": "35 Module insgesamt, davon 29 mit Modulcode (AI-XX).",
+    "expected_sources": ["Modulindex.txt"]
+  },
+  {
+    "id": "q19",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "Wie viele SWS hat das Modul Algorithmen und Datenstrukturen (AI-08)?",
+    "expected_answer": "AI-08 Algorithmen und Datenstrukturen hat 4 SWS und 5 ECTS.",
+    "expected_sources": ["AI-08_Algorithmen_und_Datenstrukturen.txt"]
+  },
+  {
+    "id": "q20",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "Was ist die Lehrform von IT-Security (AI-28)?",
+    "expected_answer": "AI-28 IT-Security wird als Vorlesung/Labor angeboten.",
+    "expected_sources": ["AI-28_IT-Security.txt"]
+  },
+  {
+    "id": "q21",
+    "category": "Mehrschritt",
+    "difficulty": "hard",
+    "facet": "modul",
+    "question": "Welches Modul vermittelt Grundkenntnisse über das WWW und HTML, und in welchem Semester findet es statt?",
+    "expected_answer": "AI-01 Grafische Benutzerschnittstellen vermittelt Web-Technologien (HTML, CSS, JavaScript) im 1. Semester.",
+    "expected_sources": ["AI-01_Grafische_Benutzerschnittstellen.txt"]
+  },
+  {
+    "id": "q22",
+    "category": "Mehrschritt",
+    "difficulty": "hard",
+    "facet": "modul",
+    "question": "Wie viele ECTS muss man im Hauptstudium (Semester 4-7) sammeln?",
+    "expected_answer": "Hauptstudium (Sem 4-7) umfasst 19 Module. Mit 30 ECTS pro Semester ergibt sich 120 ECTS plus die Betriebliche Praxis (30 ECTS) und die Vertiefungen, abhängig von der Wahl. Konkret können dies bis zu 150 ECTS im Hauptstudium sein.",
+    "expected_sources": ["Modulindex.txt", "AI-23_Betriebliche_Praxis.txt"]
+  },
+  {
+    "id": "q23",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "Wie viele Stunden Workload hat Datenbanksysteme 1?",
+    "expected_answer": "150 Stunden Workload (60h Lehrveranstaltung, 90h Selbststudium).",
+    "expected_sources": ["AI-13_Datenbanksysteme1.txt"]
+  },
+  {
+    "id": "q24",
+    "category": "Mehrschritt",
+    "difficulty": "medium",
+    "facet": "modul",
+    "question": "Welche Module befassen sich mit Software Engineering und in welchen Semestern liegen sie?",
+    "expected_answer": "AI-14 Software Engineering 1 im 3. Semester und AI-20 Software Engineering 2 im 4. Semester, je 5 ECTS.",
+    "expected_sources": ["AI-14_Software_Engineering1.txt", "AI-20_Software_Engineering2.txt"]
+  },
+  {
+    "id": "q25",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "modul",
+    "question": "In welchem Semester ist die Betriebliche Praxis?",
+    "expected_answer": "Die Betriebliche Praxis (AI-23) findet im 6. Semester statt.",
+    "expected_sources": ["AI-23_Betriebliche_Praxis.txt"]
+  },
+  {
+    "id": "q26",
+    "category": "Mehrschritt",
+    "difficulty": "hard",
+    "facet": "modul",
+    "question": "Welche Module sind im 1. Semester Pflicht und wie viele ECTS bringen sie zusammen?",
+    "expected_answer": "AI-01 Grafische Benutzerschnittstellen, AI-02 Technische Informatik, AI-03 Methodenkompetenz, AI-04 Programmierung 1 und AI-05 Mathematik 1. Zusammen 30 ECTS (5 Module je 5-7 ECTS).",
+    "expected_sources": [
+      "AI-01_Grafische_Benutzerschnittstellen.txt",
+      "AI-02_Technische_Informatik.txt",
+      "AI-03_Methodenkompetenz.txt",
+      "AI-04_Programmierung1.txt",
+      "AI-05_Mathematik1.txt"
+    ]
+  },
+  {
+    "id": "q27",
+    "category": "Faktenfrage",
+    "difficulty": "medium",
+    "facet": "modul",
+    "question": "Welche Programmiersprache wird in Programmierung 1 (AI-04) hauptsächlich gelehrt?",
+    "expected_answer": "AI-04 Programmierung 1 vermittelt strukturiertes Programmieren (typischerweise mit Java/C oder vergleichbarer Sprache); Details siehe Modulbeschreibung.",
+    "expected_sources": ["AI-04_Programmierung1.txt"]
+  },
+  {
+    "id": "q28",
+    "category": "Faktenfrage",
+    "difficulty": "easy",
+    "facet": "allgemein",
+    "question": "Was passiert, wenn ich eine angemeldete Prüfung nicht antrete?",
+    "expected_answer": "Sie wird als nicht bestanden (5,0) gewertet.",
+    "expected_sources": ["Pruefungsregeln.txt"]
+  },
+  {
+    "id": "q29",
+    "category": "Mehrschritt",
+    "difficulty": "hard",
+    "facet": "modul",
+    "question": "Welche Embedded-Systems-Module gibt es und wann?",
+    "expected_answer": "AI-21 Embedded Systems 1 im 4. Semester (5 ECTS) und die Vertiefung Embedded Systems im 7. Semester (6 ECTS).",
+    "expected_sources": [
+      "AI-21_Embedded_Systems1.txt",
+      "Vertiefung_Embedded_Systems.txt"
+    ]
+  },
+  {
+    "id": "q30",
+    "category": "Übersicht",
+    "difficulty": "medium",
+    "facet": "metadaten",
+    "question": "Wie viele Module gibt es im Grundstudium (Semester 1-3)?",
+    "expected_answer": "16 Module im Grundstudium.",
+    "expected_sources": ["Modulindex.txt"]
+  }
+]
